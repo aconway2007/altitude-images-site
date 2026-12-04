@@ -15,11 +15,9 @@
                      campus flight approval is confirmed. Insurance is
                      already shown everywhere and is not behind this flag.
   
-    FORM_ENDPOINT    Where the booking form posts. Empty = the form opens the
-                     visitor's email app with everything pre-filled to
-                     andrew@altitudeimagesllc.com. Paste a Formspree form URL
-                     (free tier) to get inquiries emailed to you with no
-                     email app step, e.g. 'https://formspree.io/f/abcdwxyz'.
+    FORM_ENDPOINT    Where the booking form posts (Formspree). Inquiries are
+                     emailed to andrew@altitudeimagesllc.com. Set it to ''
+                     to fall back to opening the visitor's email app.
   
     HERO_VIDEO       Empty = still image only. Set to '../assets/oxford-hero.mp4'
                      once that clip exists. Skipped for reduced-motion and
@@ -28,11 +26,10 @@
     ── PLACEHOLDERS ────────────────────────────────────────────────────────
     TODO(images)  Hero still is ../events.jpg for now.
     Work tiles     ../assets/work-*.jpg (3 tiles). Add Oxford shots as you get them.
-    TODO(prices)  Package prices are placeholders, search for TODO(prices).
   -->
   <script>
     const CAMPUS_APPROVED = false;   // TODO: flip to true once campus flight approval is confirmed
-    const FORM_ENDPOINT   = '';      // e.g. 'https://formspree.io/f/abcdwxyz'
+    const FORM_ENDPOINT   = 'https://formspree.io/f/mppraeyn';
     const HERO_VIDEO      = '';      // e.g. '../assets/oxford-hero.mp4'
   </script>
 
@@ -41,6 +38,10 @@
   <meta name="description" content="FAA certified drone photo and video for Miami University orgs and Oxford, OH events. Formals, philanthropy, tailgates and graduation, delivered in 48 hours.">
   <link rel="canonical" href="https://altitudeimagesllc.com/oxford-events/">
   <meta name="theme-color" content="#080E1C">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website">
@@ -1130,8 +1131,7 @@
     </section>
 
     <!-- 4. PACKAGES -->
-    <!-- TODO(prices): $149 / $199 / $249 are placeholders. Confirm before launch
-         (also update the matching "price" values in the JSON-LD in <head>). -->
+    <!-- Prices also appear in the JSON-LD in <head>; keep both in step. -->
     <section id="packages" aria-labelledby="packages-title">
       <div class="wrap">
         <div class="section-head center reveal">
@@ -1143,7 +1143,7 @@
         <div class="cards">
           <div class="card reveal d1">
             <h3 class="card-pkg">Event Stills</h3>
-            <div class="card-price"><sup>$</sup>149</div><!-- TODO(prices) -->
+            <div class="card-price"><sup>$</sup>149</div>
             <div class="card-hr"></div>
             <ul class="card-features">
               <li>10 edited aerial photos</li>
@@ -1155,7 +1155,7 @@
 
           <div class="card reveal d2">
             <h3 class="card-pkg">Event Reel</h3>
-            <div class="card-price"><sup>$</sup>199</div><!-- TODO(prices) -->
+            <div class="card-price"><sup>$</sup>199</div>
             <div class="card-hr"></div>
             <ul class="card-features">
               <li>30 to 45 second vertical Reel</li>
@@ -1169,7 +1169,7 @@
           <div class="card featured reveal d3">
             <div class="card-badge">Most Popular</div>
             <h3 class="card-pkg">Full Coverage</h3>
-            <div class="card-price"><sup>$</sup>249</div><!-- TODO(prices) -->
+            <div class="card-price"><sup>$</sup>249</div>
             <div class="card-hr"></div>
             <ul class="card-features">
               <li>Vertical Reel plus raw clips</li>
